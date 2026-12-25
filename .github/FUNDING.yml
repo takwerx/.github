@@ -1,0 +1,4 @@
+# Default funding links for every public takwerx repository that has no FUNDING.yml of its own.
+custom: ["https://www.thetaksyndicate.org/support/"]
+# Add this line only after GitHub approves the Sponsors account:
+# github: takwerx
